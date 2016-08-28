@@ -14,8 +14,8 @@ Fackeljakten går ut på att 2-4 spelare ska in till mitten av slottet för att 
 ##Heliga facklan
 * Den heliga facklan visar alltid upp vart fackelbär är för alla spelare
 * Den heliga facklan drar till sig monstret
-* Om ett monster dödar fackelbäraren så börjar det monstret bära tillbaka till kammaren
-* Monster kan dölja var facklan är. (Eller inte. Diskussionsfråga)
+* Om ett monster dödar fackelbäraren så börjar det monstret bära tillbaka till kammaren eller facklan återvänder direkt tillbaka till skattkammaren när en hjälte tappar den. (Diskussionsfråga)
+* Monster kan dölja var facklan är eller inte. (Diskussionsfråga)
 
 ##Kartan
 * Satt storlek på kartan
@@ -24,6 +24,8 @@ Fackeljakten går ut på att 2-4 spelare ska in till mitten av slottet för att 
 * En rum visas när spelaren är på väg in i det rummet.
 * Kartan kan hålla hemliga rum som kan vara fyllda med skatter.
 * Kartan kan ha hemliga gångar som användare kan hitta som tar dom emellan två rum.
+* När hjälten går in i skattkammaren och plockar en gyllene facklan så stängs dörren som hjältet gick in i genom, och hjälten måste därför välja en annan dörr. Dörren låses upp när Hjälten tappar facklan och facklan har återvänt till skattkammaren.
+* Skattkammaren kommer ha fyra olika dörrar som hjältarna kan använda för att ta sig in.
 
 ##Kort
 * Kort har magiska krafter
@@ -47,7 +49,8 @@ Fackeljakten går ut på att 2-4 spelare ska in till mitten av slottet för att 
 ##Hjälten
 * Hjälten börjar på Level 1 och med inga eller lite egenskaper och saker
 * Genom att slås, utforska rum, studera så kan hjälten uppgraderas. (t.ex Detta kan leda till att hjälten kan se hur farliga rum är innan han har gått in än. Hjälten kan ta två steg istället för ett.)
-* Hjälten kan hålla i vapen, rustning, prylar, kläder som hjälpen hjälten att bli starkare 
+* Hjälten kan hålla i vapen, rustning, prylar, kläder som hjälpen hjälten att bli starkare
+* Om Hjälten inte har något livpoäng kvar kan hjälten inte röra sig och måste därför vila. 
 * Hjälten kan välja mellan att gå, studera, vila eller söka
 * Hjälten väljer att gå till nytt rum så dras ett rum kort och användaren få information om vad som finns i det rummet.
 * Hjälten väljer att studera så blir hjältens erfarenhetspoäng högre och kan snabbare uppgradera sig.
@@ -59,3 +62,8 @@ Fackeljakten går ut på att 2-4 spelare ska in till mitten av slottet för att 
 * Fiender kan tappa guld, vapen, prylar etc när de har blivit besegrade.
 * Desto högre nivå fienden har desto mer/starkare saker tappar monstret.
 * Fiender kan försöka fly om de har lite liv. Om fienden flyr så tappar den mindre av skatten.
+
+##Slagsmål
+* När en hjälte möter ett monster, så kommer ett slagsmål ske emellan dessa varelse.
+* När en hjälte möter ett en annan hjälte, så kan användaren bestämma sig om den vill gå in i ett slagsmål.
+* Hur detta ska ske har inte bestämts än. 
