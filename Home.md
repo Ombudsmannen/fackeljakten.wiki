@@ -66,4 +66,5 @@ Fackeljakten går ut på att 2-4 spelare ska in till mitten av slottet för att 
 ##Slagsmål
 * När en hjälte möter ett monster, så kommer ett slagsmål ske emellan dessa varelse.
 * När en hjälte möter ett en annan hjälte, så kan användaren bestämma sig om den vill gå in i ett slagsmål.
+* Om en hjälte vinner en kamp mot en annan hjälte så får man en eller mer föremål från den andra hjälten.
 * Hur detta ska ske har inte bestämts än. 
