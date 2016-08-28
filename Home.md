@@ -1,5 +1,7 @@
 #Welcome to the fackeljakten wiki!
 
+Fackeljakten går ut på att 2-4 spelare ska in till mitten av slottet för att hämta den gyllene facklan och ta med den tillbaka till sin utgång. Men inne i slottet finns det massor av monster som vaktar facklan och kommer inte att släppa den utan en kamp.
+
 ##Spelet
 * Turbaserat spel
 * 2-4 spelare
